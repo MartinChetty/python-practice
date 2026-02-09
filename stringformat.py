@@ -1,0 +1,7 @@
+num=int(input("Enter the number:"))
+print("---decimal to binary---")
+print("{0:b}".format(num))
+print("---decimal to octal---")
+print("{0:o}".format(num))
+print("---decimal to hexadecimal---")
+print("{0:x}".format(num))

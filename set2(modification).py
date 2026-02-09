@@ -1,0 +1,17 @@
+s={5,78,92,77,105,3,67}
+print(s)
+s.add(999)
+print(s)
+s.remove(999)
+print(s)
+s.pop() 
+print(s)
+print("-----------------------")
+#methods...
+s={5,78,92,77,105,3,67}
+print(s)
+#s.remove(111)
+s.discard(111)
+print(s)   
+s.update({33,44,55})
+print(s)   

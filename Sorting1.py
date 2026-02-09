@@ -1,0 +1,12 @@
+lst1=[60,50,10,40,30,20]
+lst2=['python','java','abc','ruby']
+print(lst1)
+print(lst2)
+lst1.sort()
+lst2.sort()
+print(lst1)
+print(lst2)
+lst1.sort(reverse=True)
+lst2.sort(reverse=True)
+print(lst1)
+print(lst2)

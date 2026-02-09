@@ -1,0 +1,25 @@
+print("---sorted() vs sort()---")
+print("by using sorted():")
+lst=[25,17,36,7,55,13]
+print(lst)
+lst=sorted(lst)
+print(lst)
+lst=sorted(lst,reverse=True)
+print(lst)
+print("by using sort():")
+lst=[25,17,36,7,55,13]
+lst.sort()
+print(lst)
+lst.sort(reverse=True)
+print(lst)
+print()
+print("---reversed() vs reverse()---")
+print("by using reversed():")
+lst=[25,17,36,7,55,13]
+print(lst)
+rev_lst=list(reversed(lst))
+print(rev_lst)
+print("by using reverse():")
+lst=[25,17,36,7,55,13]
+lst.reverse()
+print(lst)
